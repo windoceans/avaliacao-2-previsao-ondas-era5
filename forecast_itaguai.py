@@ -1,4 +1,8 @@
-"""Reproduce the 12 h and 24 h ERA5 wave-height benchmarks."""
+"""Reproduce the 12 h and 24 h ERA5 wave-height benchmarks.
+
+AI assistance disclosure:
+ChatGPT (OpenAI) assisted with code development and review, the analysis, and manuscript drafting. Gemini (Google) assisted with reviewing the manuscript.
+"""
 
 import argparse
 import hashlib
