@@ -17,7 +17,7 @@ O notebook contém o mesmo código de forecast_itaguai.py e exibe métricas, hip
 
 ## Uso de inteligência artificial
 
-ChatGPT (OpenAI) auxiliou no desenvolvimento e na revisão do código, na análise dos resultados e na redação do artigo. Gemini (Google) auxiliou na revisão do texto.
+ChatGPT (OpenAI) auxiliou na análise do banco de dados e na elaboração do código. Gemini (Google) auxiliou na revisão do texto.
 
 ## Reproduction instructions
 

@@ -1,7 +1,7 @@
 """Reproduce the 12 h and 24 h ERA5 wave-height benchmarks.
 
-AI assistance disclosure:
-ChatGPT (OpenAI) assisted with code development and review, the analysis, and manuscript drafting. Gemini (Google) assisted with reviewing the manuscript.
+Uso de inteligência artificial:
+ChatGPT (OpenAI) auxiliou na análise do banco de dados e na elaboração do código. Gemini (Google) auxiliou na revisão do texto.
 """
 
 import argparse
